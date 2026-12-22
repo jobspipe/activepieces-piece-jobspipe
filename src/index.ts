@@ -7,7 +7,7 @@ import { getCompanyProfileAction } from './lib/actions/get-company-profile';
 
 export const jobspipe = createPiece({
     displayName: 'JobsPipe',
-    description: 'Search live job postings and company profiles from 30+ job boards and ATS platforms.',
+    description: 'Search live job postings and company profiles from 60+ job boards and ATS platforms.',
     minimumSupportedRelease: '0.36.1',
     logoUrl: 'https://cdn.activepieces.com/pieces/jobspipe.png',
     categories: [PieceCategory.BUSINESS_INTELLIGENCE],

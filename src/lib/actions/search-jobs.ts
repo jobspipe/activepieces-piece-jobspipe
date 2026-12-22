@@ -7,11 +7,11 @@ export const searchJobsAction = createAction({
     auth: jobspipeAuth,
     name: 'search_jobs',
     displayName: 'Search Jobs',
-    description: 'Search live job postings from 30+ job boards and ATS platforms.',
+    description: 'Search live job postings from 60+ job boards and ATS platforms.',
     audience: 'both',
     aiMetadata: {
         description:
-            'Search JobsPipe for live job postings matching filters (title, location, company, seniority, remote, posted date, salary, skills, etc). Returns normalized postings from 30+ sources including LinkedIn, Indeed, Greenhouse, Workday, and more. Safe to retry; results may change between calls.',
+            'Search JobsPipe for live job postings matching filters (title, location, company, seniority, remote, posted date, salary, skills, etc). Returns normalized postings from 60+ sources including LinkedIn, Indeed, Greenhouse, Workday, and more. Safe to retry; results may change between calls.',
         idempotent: true,
     },
     props: {
