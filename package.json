@@ -1,7 +1,7 @@
 {
   "name": "@jobspipe/piece-jobspipe",
   "version": "0.1.0",
-  "description": "JobsPipe piece for Activepieces - Search live job postings and company profiles from 30+ job boards",
+  "description": "JobsPipe piece for Activepieces - Search live job postings and company profiles from 60+ job boards",
   "main": "dist/index.js",
   "types": "dist/index.d.ts",
   "files": [

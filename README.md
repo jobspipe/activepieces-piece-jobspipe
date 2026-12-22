@@ -1,6 +1,6 @@
 # @jobspipe/piece-jobspipe
 
-JobsPipe piece for Activepieces - Search live job postings and company profiles from 30+ job boards and ATS platforms.
+JobsPipe piece for Activepieces - Search live job postings and company profiles from 60+ job boards and ATS platforms.
 
 ## About
 
@@ -41,7 +41,7 @@ When adding a JobsPipe action to your flow:
 
 ### Search Jobs
 
-Search live job postings from 30+ sources with advanced filters.
+Search live job postings from 60+ sources with advanced filters.
 
 **Filters:**
 - **Job Titles** - Match any of these role keywords (e.g. "data engineer", "senior developer")
